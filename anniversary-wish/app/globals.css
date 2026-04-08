@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Dancing+Script:wght@400;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Playfair Display", serif;
+  --font-body: "Cormorant Garamond", serif;
+  --font-script: "Dancing Script", cursive;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); overflow-x: hidden; }
+
+.anniversary-page > section + section {
+  margin-top: clamp(2rem, 6vw, 5rem);
+}
+
+.font-display { font-family: var(--font-display); }
+.font-script { font-family: var(--font-script); }
+.font-body { font-family: var(--font-body); }
+
+.text-shimmer {
+  background: linear-gradient(90deg, #f43f5e 0%, #ff6b9d 25%, #f5c518 50%, #ff6b9d 75%, #f43f5e 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s linear infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.bg-petal-gradient {
+  background: radial-gradient(ellipse at 20% 20%, #ffe4ec 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, #ffd6e7 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, #fff9f0 0%, #fff1f5 100%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 182, 193, 0.4);
+  box-shadow: 0 8px 32px rgba(244, 63, 94, 0.1), 0 2px 8px rgba(244, 63, 94, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.glow-pink {
+  box-shadow: 0 0 30px rgba(244, 63, 94, 0.3), 0 0 60px rgba(244, 63, 94, 0.1);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #fff1f5; }
+::-webkit-scrollbar-thumb { background: #fda4af; border-radius: 3px; }

@@ -837,7 +837,7 @@ export default function Home() {
       style={{ display: "inline-block", marginBottom: 36 }}
     >
       <img
-        src="/anniversary.PNG"
+        src="/anniversary.png"
         alt="Anniversary"
         style={{
           width: "clamp(200px, 55%, 320px)",
